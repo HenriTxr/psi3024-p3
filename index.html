@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estudos para a P3 · PSI3024 · P3</title>
+<meta name="description" content="Lógica CMOS, memórias e conversores, aula por aula.">
+<link rel="stylesheet" href="estilo.css">
+<script>
+window.MathJax = {
+  loader: {load: ['[tex]/html']},
+  tex: {packages: {'[+]': ['html']}, inlineMath: [['$', '$']],
+        displayMath: [['$$', '$$']], processEscapes: true},
+  options: {enableMenu: false},
+  startup: {pageReady: function () {
+    return MathJax.startup.defaultPageReady().then(function () {
+      if (window.P3) window.P3.depoisDoMathJax();
+    });
+  }}
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<script defer src="site.js"></script>
+</head>
+
+<body>
+<header class="topo"><a class="marca" href="index.html">PSI3024 · P3</a></header>
+<main class="conteudo">
+<header class="cab-aula"><h1>Estudos para a P3</h1><p class="cab-sub">PSI3024 Eletrônica · aulas 28 a 39 · Sedra & Smith, 5ª ed., Cap. 10, 11 e 9</p><p class="dica-uso">Cada aula tem três partes: os conceitos e as perguntas que ela responde; um exemplo do Sedra resolvido sem pular etapas; e o testinho para você resolver, com um botão por passo.</p></header>
+<section class="bloco-indice"><h2>Lógica CMOS</h2><ol class="cartoes">
+<li><div class="cartao indisponivel"><span class="cartao-aula">Aula 28 · 23/10</span><span class="cartao-tit">Portas CMOS: PUN, PDN, NOU e NE</span><span class="cartao-sub">a estrutura das portas estáticas e a regra série = E, paralelo = OU</span><span class="cartao-selo">em produção</span></div></li>
+<li><div class="cartao indisponivel"><span class="cartao-aula">Aula 29 · 23/10</span><span class="cartao-tit">Portas complexas e dimensionamento</span><span class="cartao-sub">ou-exclusivo, transistor equivalente de série/paralelo, Exemplo 10.2</span><span class="cartao-selo">em produção</span></div></li>
+<li><div class="cartao indisponivel"><span class="cartao-aula">Aula 30 · 06/11</span><span class="cartao-tit">Cargas NMOS e lógica pseudo-NMOS</span><span class="cartao-sub">a razão r, o V_OL que não é zero e a potência estática</span><span class="cartao-selo">em produção</span></div></li>
+<li><a class="cartao" href="aula-31.html"><span class="cartao-aula">Aula 31 · 06/11</span><span class="cartao-tit">Lógica por transistor de passagem</span><span class="cartao-sub">o &quot;1 pobre&quot; do NMOS de passagem, o &quot;bom 0&quot; e a iteração de V_t</span></a></li>
+<li><div class="cartao indisponivel"><span class="cartao-aula">Aula 32 · 09/11</span><span class="cartao-tit">Porta de transmissão: chave, MUX e XOR</span><span class="cartao-sub">NMOS ∥ PMOS passa os dois níveis inteiros</span><span class="cartao-selo">em produção</span></div></li>
+<li><div class="cartao indisponivel"><span class="cartao-aula">Aula 33 · 13/11</span><span class="cartao-tit">Lógica dinâmica e dominó</span><span class="cartao-sub">pré-carga, avaliação e o atraso pela corrente média</span><span class="cartao-selo">em produção</span></div></li>
+</ol></section>
+<section class="bloco-indice"><h2>Memórias</h2><ol class="cartoes">
+<li><div class="cartao indisponivel"><span class="cartao-aula">Aula 34 · 13/11</span><span class="cartao-tit">Oscilador em anel, organização das memórias, célula SRAM</span><span class="cartao-sub">linhas, colunas e a célula de seis transistores</span><span class="cartao-selo">em produção</span></div></li>
+<li><div class="cartao indisponivel"><span class="cartao-aula">Aula 35 · 16/11</span><span class="cartao-tit">Leitura e escrita da SRAM</span><span class="cartao-sub">Exemplo 11.2: igualar correntes e descarga da linha de bit</span><span class="cartao-selo">em produção</span></div></li>
+<li><div class="cartao indisponivel"><span class="cartao-aula">Aula 36 · 23/11</span><span class="cartao-tit">DRAM, amplificador sensor e decodificadores</span><span class="cartao-sub">divisão de carga e crescimento regenerativo</span><span class="cartao-selo">em produção</span></div></li>
+<li><div class="cartao indisponivel"><span class="cartao-aula">Aula 37 · 27/11</span><span class="cartao-tit">ROM: MOS, máscara, PROM e EPROM</span><span class="cartao-sub">Exercício 11.16: resposta RC e corrente constante</span><span class="cartao-selo">em produção</span></div></li>
+</ol></section>
+<section class="bloco-indice"><h2>Conversores</h2><ol class="cartoes">
+<li><div class="cartao indisponivel"><span class="cartao-aula">Aula 38 · 27/11</span><span class="cartao-tit">Conversores D/A</span><span class="cartao-sub">peso binário, escada R-2R e quantização</span><span class="cartao-selo">em produção</span></div></li>
+<li><div class="cartao indisponivel"><span class="cartao-aula">Aula 39 · 30/11</span><span class="cartao-tit">Conversores A/D</span><span class="cartao-sub">realimentação, dupla inclinação e paralelo</span><span class="cartao-selo">em produção</span></div></li>
+</ol></section>
+</main>
+</body></html>
