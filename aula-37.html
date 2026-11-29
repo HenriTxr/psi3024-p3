@@ -26,7 +26,7 @@ window.MathJax = {
 <body>
 <header class="topo"><a class="marca" href="index.html">PSI3024 · P3</a><span class="topo-bloco">Memórias</span></header>
 <main class="conteudo">
-<nav class="nav-aulas" aria-label="Navegação entre aulas"><a class="nav-ant" href="aula-36.html"><small>DRAM, amplificador sensor e decodificadores</small>← Aula 36</a><a class="nav-indice" href="index.html">Índice</a><span class="nav-prox indisponivel"><small>em produção</small>Aula 38 →</span></nav>
+<nav class="nav-aulas" aria-label="Navegação entre aulas"><a class="nav-ant" href="aula-36.html"><small>DRAM, amplificador sensor e decodificadores</small>← Aula 36</a><a class="nav-indice" href="index.html">Índice</a><a class="nav-prox" href="aula-38.html"><small>Conversores D/A</small>Aula 38 →</a></nav>
 <header class="cab-aula"><div class="cab-bloco">Memórias · 27/11</div><h1>Aula 37 — ROM: MOS, máscara, PROM e EPROM</h1>
 <p class="cab-sub">A ROM MOS como matriz NOU, a leitura com pré-carga, os três atrasos de uma leitura e as ROMs programáveis (máscara, PROM, EPROM)</p>
 <p class="cab-fonte">Sedra &amp; Smith, 5ª ed., seção 11.6, p. 654-657 · glossário 11e · Exercício 11.16 · sem testinho real (questão inventada)</p>
@@ -180,7 +180,7 @@ window.MathJax = {
 <p><strong>Conferência:</strong> a conta foi refeita em Python (14,8359 ns).</p>
 <aside class="caixa caixa-intuicao"><div class="caixa-cab"><span class="caixa-icone">💡</span><span class="caixa-rot">Intuição</span> <span class="caixa-tit">O ponto da questão</span></div><div class="caixa-corpo"><p>Mais de 90 % do tempo de leitura (13,82 de 14,84 ns) é a <strong>espera pela linha de palavra</strong>; a descarga da linha de bit, com o sensor, leva só 1,02 ns. É a mensagem do Exercício 11.16: numa ROM, o gargalo é o RC da linha de palavra de silício policristalino.</p></div></aside>
 <aside class="caixa caixa-aviso"><div class="caixa-cab"><span class="caixa-icone">⚠️</span><span class="caixa-rot">Armadilha</span> <span class="caixa-tit">Armadilhas desta questão</span></div><div class="caixa-corpo"><p>Usar $\class{vx-55}{t_r} = \class{vx-120}{\tau}\ln 9$ (de 10 % a 90 %) no lugar de $\class{vx-4}{t_{90}}$ (de 0 a 90 %) dá 14,20 ns. Usar o degrau de $t = \class{vx-120}{\tau}$ (3,16 V, como no exercício do livro) dá 8,68 ns: o enunciado aqui manda usar 90 %. E pôr $\class{vx-16}{V_{DD}}$ inteiro na porta do NMOS dá 14,60 ns.</p></div></aside></div></div></div>
-<nav class="nav-aulas" aria-label="Navegação entre aulas"><a class="nav-ant" href="aula-36.html"><small>DRAM, amplificador sensor e decodificadores</small>← Aula 36</a><a class="nav-indice" href="index.html">Índice</a><span class="nav-prox indisponivel"><small>em produção</small>Aula 38 →</span></nav>
+<nav class="nav-aulas" aria-label="Navegação entre aulas"><a class="nav-ant" href="aula-36.html"><small>DRAM, amplificador sensor e decodificadores</small>← Aula 36</a><a class="nav-indice" href="index.html">Índice</a><a class="nav-prox" href="aula-38.html"><small>Conversores D/A</small>Aula 38 →</a></nav>
 </main>
 <div id="popup-var" class="popup-var" role="dialog" aria-modal="false" aria-live="polite" hidden></div>
 <div id="lightbox" class="lightbox" hidden><button type="button" class="lb-fechar" aria-label="Fechar">×</button><div class="lb-area"><img alt=""></div><div class="lb-dica">toque na imagem para ampliar · × para fechar</div></div>
